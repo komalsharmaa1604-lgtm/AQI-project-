@@ -1,0 +1,65 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "MAE": 2.117994074768584,
+    "MSE": 29.963227095752316,
+    "RMSE": 5.473867654205052,
+    "R2": 0.9941192835585998,
+    "Accuracy": 0.9600694444444444,
+    "Precision": 0.9606737799386134,
+    "Recall": 0.9600694444444444,
+    "F1": 0.9591527413678868
+  },
+  "confusion_matrix": {
+    "Good": {
+      "Good": 264,
+      "Satisfactory": 7,
+      "Moderate": 0,
+      "Poor": 0,
+      "Very Poor": 0,
+      "Severe": 0
+    },
+    "Satisfactory": {
+      "Good": 67,
+      "Satisfactory": 1344,
+      "Moderate": 15,
+      "Poor": 1,
+      "Very Poor": 0,
+      "Severe": 0
+    },
+    "Moderate": {
+      "Good": 0,
+      "Satisfactory": 18,
+      "Moderate": 835,
+      "Poor": 1,
+      "Very Poor": 0,
+      "Severe": 0
+    },
+    "Poor": {
+      "Good": 0,
+      "Satisfactory": 0,
+      "Moderate": 2,
+      "Poor": 195,
+      "Very Poor": 1,
+      "Severe": 0
+    },
+    "Very Poor": {
+      "Good": 0,
+      "Satisfactory": 0,
+      "Moderate": 0,
+      "Poor": 0,
+      "Very Poor": 121,
+      "Severe": 2
+    },
+    "Severe": {
+      "Good": 0,
+      "Satisfactory": 0,
+      "Moderate": 0,
+      "Poor": 0,
+      "Very Poor": 1,
+      "Severe": 6
+    }
+  },
+  "n_train": 11520,
+  "n_test": 2880
+}
